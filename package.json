@@ -1,0 +1,12 @@
+{
+  "name": "orderdesk-dashboard",
+  "version": "1.4.2",
+  "private": true,
+  "description": "Orders dashboard for the OrderDesk support team",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check:tz": "node scripts/check-timezones.js"
+  },
+  "engines": { "node": ">=18" }
+}

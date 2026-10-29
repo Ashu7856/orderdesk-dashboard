@@ -1,0 +1,12 @@
+[
+  { "id": "ORD-1001", "customer": "Northwind Traders",  "total": 1240.00, "createdAt": "2026-10-26T09:15:00Z" },
+  { "id": "ORD-1002", "customer": "Bluebird Cafe",      "total": 86.50,   "createdAt": "2026-10-26T22:40:00Z" },
+  { "id": "ORD-1003", "customer": "Kestrel Logistics",  "total": 3105.25, "createdAt": "2026-10-27T03:10:00Z" },
+  { "id": "ORD-1004", "customer": "Harbor & Pine",      "total": 412.00,  "createdAt": "2026-10-27T12:00:00Z" },
+  { "id": "ORD-1005", "customer": "Lumen Studio",       "total": 249.99,  "createdAt": "2026-10-27T20:30:00Z" },
+  { "id": "ORD-1006", "customer": "Atlas Hardware",     "total": 78.40,   "createdAt": "2026-10-27T23:50:00Z" },
+  { "id": "ORD-1007", "customer": "Fernhill Bakery",    "total": 530.00,  "createdAt": "2026-10-28T01:20:00Z" },
+  { "id": "ORD-1008", "customer": "Orbit Fitness",      "total": 1999.00, "createdAt": "2026-10-28T10:05:00Z" },
+  { "id": "ORD-1009", "customer": "Cedar Row Books",    "total": 64.25,   "createdAt": "2026-10-28T15:45:00Z" },
+  { "id": "ORD-1010", "customer": "Saffron & Salt",     "total": 872.10,  "createdAt": "2026-10-28T21:10:00Z" }
+]

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrderDesk | Orders</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Orders</h1>
+      <p id="tz" class="muted"></p>
+    </header>
+
+    <section class="filters" aria-label="Filter orders by date">
+      <label>From <input type="date" id="from"></label>
+      <label>To <input type="date" id="to"></label>
+      <button id="clear" type="button">Clear dates</button>
+    </section>
+
+    <p id="count" class="muted" aria-live="polite"></p>
+
+    <table>
+      <thead><tr><th>Order</th><th>Customer</th><th>Placed (your time)</th><th class="num">Total</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+  <script src="/src/dateFilter.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
